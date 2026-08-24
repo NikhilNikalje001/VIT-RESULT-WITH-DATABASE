@@ -1,0 +1,5 @@
+com\vitresult\VitResultApplication.class
+com\vitresult\repository\StudentRepository.class
+com\vitresult\service\StudentService.class
+com\vitresult\entity\Student.class
+com\vitresult\controller\StudentController.class
